@@ -1,0 +1,51 @@
+.patient-item {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+
+    margin-bottom: 10px;
+
+    background-color: #f5f9ff;
+
+    border-left: 5px solid #1976d2;
+
+    border-radius: 8px;
+}
+
+.patient-info {
+    display: flex;
+
+    gap: 20px;
+
+    align-items: center;
+}
+
+.patient-info strong {
+    min-width: 150px;
+}
+
+.patient-info span {
+    color: #555;
+}
+
+.patient-item button {
+    padding: 7px 14px;
+
+    background-color: #e53935;
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+.patient-item button:hover {
+    background-color: #b71c1c;
+}
